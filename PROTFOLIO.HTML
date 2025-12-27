@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Protfolio</title>
+    <style>
+        /* --- General Vibes --- */
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            background-color: #faf9f6; /* Soft off-white */
+            color: #444;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* --- Warm Header --- */
+        header {
+            width: 100%;
+            padding: 60px 20px;
+            text-align: center;
+            background: #ffffff;
+            border-bottom: 1px solid #eee;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            margin: 0;
+            color: #2d3436;
+            letter-spacing: -1px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #636e72;
+            max-width: 600px;
+            margin: 15px auto 0;
+        }
+
+        .skills-pill {
+            display: inline-block;
+            background: #e1f5fe;
+            color: #039be5;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        /* --- Interactive Tabs --- */
+        .main-container {
+            width: 90%;
+            max-width: 700px;
+            margin: 40px 0;
+        }
+
+        /* Hide Radio Buttons */
+        input[type="radio"] { display: none; }
+
+        /* Navigation Styling */
+        .nav-bar {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+
+        .nav-item {
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 30px;
+            border: 1px solid #dfe6e9;
+            background: white;
+            transition: all 0.3s ease;
+            font-size: 0.95rem;
+        }
+
+        .nav-item:hover {
+            background: #f1f2f6;
+        }
+
+        /* Content Styling */
+        .content-card {
+            display: none;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            line-height: 1.8;
+        }
+
+        /* --- Logic: Show Content and Style Active Tab --- */
+        #tab1:checked ~ .nav-bar label[for="tab1"],
+        #tab2:checked ~ .nav-bar label[for="tab2"],
+        #tab3:checked ~ .nav-bar label[for="tab3"],
+        #tab4:checked ~ .nav-bar label[for="tab4"] {
+            background: #2d3436;
+            color: white;
+            border-color: #2d3436;
+        }
+
+        #tab1:checked ~ #about,
+        #tab2:checked ~ #projects,
+        #tab3:checked ~ #education,
+        #tab4:checked ~ #contact{
+            display: block;
+        }
+
+        /* --- Simple Footer --- */
+        footer {
+            margin-top: auto;
+            padding: 40px;
+            font-size: 0.85rem;
+            color: #b2bec3;
+            text-align: center;
+        }
+
+        /* Small touches */
+        h2 { color: #2d3436; margin-top: 0; }
+        .contact-info { margin-top: 20px; border-top: 1px dashed #ddd; pt: 20px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Hi, I'm Hemavarna.</h1>
+        <p>A second year Engineering student</p>
+        <span class="skills-pill">2025 Portfolio</span>
+        <span class="skills-pill">Student at BIT</span>
+        <span class="skills-pill">UI Designer</span>
+    </header>
+
+    <div class="main-container">
+        <input type="radio" id="tab1" name="portfolio" checked>
+        <input type="radio" id="tab2" name="portfolio">
+        <input type="radio" id="tab3" name="portfolio">
+         <input type="radio" id="tab4" name="portfolio">
+
+        <div class="nav-bar">
+            <label for="tab1" class="nav-item">About Me</label>
+            <label for="tab2" class="nav-item">Projects</label>
+            <label for="tab3" class="nav-item">Education</label>
+            <label for="tab4" class="nav-item">Contact</label>
+        </div>
+
+        <div id="about" class="content-card">
+            <h2>About me</h2>
+            <p>I enjoy UI/UX design and prototyping using Figma, focusing on clean layouts and intuitive user flows,exploring designs and technology</p>
+            <div class="contact-info">
+                <p><strong>Mail : </strong>hemavarna@gmail.com</p>
+            </div>
+        </div>
+
+        <div id="projects" class="content-card">
+            <h2>Projects</h2>
+            <p>Food app Ui in figma<br>Telemedicine Acess to Rural health care -Team Project</p>
+            
+        </div>
+
+        <div id="education" class="content-card">
+            <h2>Education</h2>
+            <p><strong>Btech.IT</strong><br>Batch-2024-2028</p>
+            <p><strong>Skills </strong><br>UI/UX,C,Python(Fundamentals),HTML(basics). </p>
+        </div>
+        <div id="contact" class="content-card">
+            <h2>Contact</h2>
+            <p><Strong>Phone:</Strong><br>1234567890</p>
+            <p><strong>Linkedin</strong><br><ins>linkedin.com-hema</ins></p>
+        </div>
+    </div>
+
+    <footer>
+        Designed and coded by Hemavarna
+    </footer>
+
+</body>
+</html>
